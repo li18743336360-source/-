@@ -1,0 +1,14 @@
+{
+  "name": "futures-sim",
+  "version": "1.0.0",
+  "private": true,
+  "description": "币安 U 本位永续合约模拟交易（纯模拟，无真实账户）",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test test/",
+    "check": "node scripts/check-connectivity.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
