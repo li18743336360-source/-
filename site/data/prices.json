@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-20T05:11:06.939Z",
- "day": "2026-12-20",
+ "generatedAt": "2026-12-21T05:48:16.456Z",
+ "day": "2026-12-21",
  "currency": "KRW",
  "changeWindowDays": 7,
  "sources": [
@@ -18,7 +18,7 @@
     "E"
    ],
    "priceDate": "2026-12-19",
-   "fetchedAt": "2026-12-20T05:11:06.939Z",
+   "fetchedAt": "2026-12-21T05:48:16.456Z",
    "ok": true,
    "error": null,
    "entryCount": 127
@@ -34,8 +34,8 @@
     "B+",
     "B"
    ],
-   "priceDate": "2026-12-17",
-   "fetchedAt": "2026-12-20T05:11:06.939Z",
+   "priceDate": "2026-12-18",
+   "fetchedAt": "2026-12-21T05:48:16.456Z",
    "ok": true,
    "error": null,
    "entryCount": 104
